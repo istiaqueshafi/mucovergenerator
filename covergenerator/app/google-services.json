@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "107115459090",
+    "project_id": "mu-cover-generator",
+    "storage_bucket": "mu-cover-generator.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107115459090:android:db8ef4008b9aaf4ee65ecb",
+        "android_client_info": {
+          "package_name": "com.mu.covergenerator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz6PxKiIB4pT-eiWreTFSwfXO0XstPWWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
